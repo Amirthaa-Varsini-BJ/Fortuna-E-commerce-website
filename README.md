@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Fortuna-E-commerce-website
+Fortuna is a modern E-Commerce web application built with React.js, featuring product listings, cart &amp; wishlist management, order history, PDF receipts, and sleek UI with animations.
+>>>>>>> 06ed98e34141dd2fa1729b418149d4767007de66
